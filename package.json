@@ -80,7 +80,7 @@
     "aws-cdk-lib": "2.20.0",
     "aws-embedded-metrics": "^2.0.4",
     "aws-sdk": "^2.1000.0",
-    "axios": "^0.21.4",
+    "axios": "^0.36.0",
     "cdk-nag": "^2.14.14",
     "constructs": "^10.0.0",
     "fhir-works-on-aws-authz-rbac": "5.0.0",
@@ -98,7 +98,7 @@
     "yargs": "^16.2.0"
   },
   "resolutions": {
-    "axios": "^0.21.4",
+    "axios": "^0.36.0",
     "tar": "^6.1.2",
     "simple-git": "^3.3.0",
     "dot-prop": "^5.1.1",
